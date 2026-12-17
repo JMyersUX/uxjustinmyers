@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D&amp;D Beyond Redesign | Justin Myers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon/icon-32.png">
+  <link rel="apple-touch-icon" href="../images/favicon/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">JM</a>
+      <nav class="nav">
+        <a class="active" href="../index.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="../Justin_Myers_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Title -->
+    <section class="cs-hero wrap">
+      <p class="cs-dates">Fall 2026 <span>Team Project · HCI 457, DePaul University</span></p>
+      <h1>D&amp;D Beyond Redesign</h1>
+    </section>
+
+    <!-- Cover image -->
+    <div class="wrap">
+      <div class="thumb cs-cover phone-hero">
+        <img src="../images/dnd/hero-phone.png" alt="Redesigned D&amp;D Beyond Create a Campaign screen on an iPhone, showing the Rules, World, Review progress bar, New DM or Experienced choice, and rules edition options">
+      </div>
+      <p class="proto-cta center"><a class="btn-proto" href="https://www.figma.com/proto/ARqk0kEwu9kG4ZDiGcXkA1/Dnd-Beyond-Redesign?node-id=26-1287&amp;p=f&amp;t=AQIzrsYSxM4LxxP1-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=26%3A1287&amp;show-proto-sidebar=1" target="_blank" rel="noopener">View Prototype <span aria-hidden="true">↗</span></a></p>
+      <nav class="jump-nav" aria-label="Jump to section">
+        <a href="#overview">Overview</a>
+        <a href="#define">Define</a>
+        <a href="#research">Research</a>
+        <a href="#ideate">Ideate</a>
+        <a href="#test">Test</a>
+        <a href="#evaluate">Evaluate</a>
+        <a href="#design">Design</a>
+        <a href="#reflect">Reflect</a>
+      </nav>
+    </div>
+
+    <!-- Details -->
+    <section class="wrap">
+      <div class="text-col details">
+        <h2>Details</h2>
+        <dl>
+          <dt>Role</dt>
+          <dd>UX Researcher &amp; Information Architect on a team of three</dd>
+          <dt>Focus</dt>
+          <dd>Content Inventory, Open &amp; Closed Card Sorting, Tree Testing, Heuristic Task Analysis, Sitemaps, Wireframe Annotation</dd>
+          <dt>Team</dt>
+          <dd>Justin Myers, JJ Sheehan, Vasanth Pandi</dd>
+          <dt>Platform</dt>
+          <dd>Responsive Website</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Big callout -->
+    <section class="wrap">
+      <p class="callout">After several redesigns and 50+ years of game jargon, the tools players use most are buried and hard to understand.</p>
+    </section>
+
+    <!-- Overview -->
+    <section class="wrap cs-section" id="overview">
+      <div class="text-col">
+        <p class="section-eyebrow">Overview</p>
+        <h2>Overview</h2>
+        <p>D&amp;D Beyond is the official digital companion for fifth-edition Dungeons &amp; Dragons, offering searchable books, character and campaign tools, and a virtual tabletop. It's where many players and Game Masters plan, play, and look things up mid-session.</p>
+        <p>Our project focused on the site's main navigation and on making it more accessible for both experienced and newer players. Through a content inventory, three rounds of card sorting, three rounds of tree testing, and a heuristic analysis of two key tasks, we rebuilt the sitemap and redesigned the character and campaign creation flows. The goal: optimize D&amp;D Beyond as a tool not just for planning and playing, but also for learning.</p>
+      </div>
+
+      <!-- Solution carousel: Create a Character flow in phones -->
+      <div class="carousel" aria-roledescription="carousel" aria-label="Create a Character wireframes">
+        <p class="carousel-eyebrow">The Solution</p>
+        <h3 class="carousel-title">A guided, step-by-step Character Builder</h3>
+        <div class="carousel-viewport">
+          <div class="carousel-track" tabindex="0">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 10">
+              <p class="slide-label">Home</p>
+              <p class="slide-text">The user starts from the D&amp;D Beyond home page.</p>
+              <img src="../images/dnd/phones/char-1.png" alt="Home page wireframe in a phone">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 10">
+              <p class="slide-label">Tools Menu</p>
+              <p class="slide-text">Character Builder now lives under Tools in the new navigation.</p>
+              <img src="../images/dnd/phones/char-2.png" alt="Navigation menu with Tools expanded">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 10">
+              <p class="slide-label">Step 1 · Class</p>
+              <p class="slide-text">A progress bar, name suggestions, and 5.5e and 5e classes split into separate groups.</p>
+              <img src="../images/dnd/phones/char-3.png" alt="Choose a class step">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="4 of 10">
+              <p class="slide-label">Step 2 · Species</p>
+              <p class="slide-text">Species are grouped by rule set, with an option to show legacy content.</p>
+              <img src="../images/dnd/phones/char-4.png" alt="Choose species step">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="5 of 10">
+              <p class="slide-label">Step 3 · Background</p>
+              <p class="slide-text">Missing choices are flagged at the top so nothing is left incomplete.</p>
+              <img src="../images/dnd/phones/char-5.png" alt="Choose background step">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="6 of 10">
+              <p class="slide-label">Step 4 · Ability Scores</p>
+              <p class="slide-text">Score calculations are laid out for each ability, with info icons to explain the terms.</p>
+              <img src="../images/dnd/phones/char-6.png" alt="Ability scores step">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="7 of 10">
+              <p class="slide-label">Step 5 · Equipment</p>
+              <p class="slide-text">Choose starting equipment or gold, then manage inventory and currency.</p>
+              <img src="../images/dnd/phones/char-7.png" alt="Choose equipment step">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="8 of 10">
+              <p class="slide-label">Review</p>
+              <p class="slide-text">Every choice is summarized with Edit links before the character is created.</p>
+              <img src="../images/dnd/phones/char-8.png" alt="Review your character screen">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="9 of 10">
+              <p class="slide-label">Character Created</p>
+              <p class="slide-text">Clear confirmation that the character was saved.</p>
+              <img src="../images/dnd/phones/char-9.png" alt="Character created confirmation">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="10 of 10">
+              <p class="slide-label">What's Next</p>
+              <p class="slide-text">View the character sheet, export to PDF, find a group, or start a campaign.</p>
+              <img src="../images/dnd/phones/char-10.png" alt="Next steps after creating a character">
+            </article>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous screen">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next screen">&#8250;</button>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- Problem & Goal -->
+    <section class="wrap cs-section" id="define">
+      <div class="text-col">
+        <p class="section-eyebrow">Define</p>
+        <h2>The Problem</h2>
+        <p>D&amp;D Beyond has gone through several redesigns, and each one has left the site harder to navigate. We identified three core issues:</p>
+        <ol class="findings">
+          <li>
+            <h3>Frequently used content is buried</h3>
+            <p>The content players reach for most often is hidden under layers of menus.</p>
+          </li>
+          <li>
+            <h3>Game terms and jargon</h3>
+            <p>More than 50 years of D&amp;D jargon creates a barrier for new users, and unclear feature names confuse new and experienced players alike.</p>
+          </li>
+          <li>
+            <h3>Unrelated suggested content</h3>
+            <p>Suggested content often doesn't match the heading it sits under.</p>
+          </li>
+        </ol>
+        <h3>The Goal</h3>
+        <p>Improve the main navigation and make the site more accessible for both experienced and newer players, so D&amp;D Beyond works as a tool not just for planning and playing, but also for learning.</p>
+      </div>
+    </section>
+
+    <!-- Users -->
+    <section class="wrap cs-section" id="research">
+      <div class="text-col">
+        <p class="section-eyebrow">Research</p>
+        <h2>Users &amp; Key Tasks</h2>
+        <p>We defined two user groups. Many people belong to both.</p>
+        <ul class="plain">
+          <li><strong>Game Masters</strong> act as the "referee" who runs and manages the game. They're the most likely to subscribe and can be experienced, returning, or brand new.</li>
+          <li><strong>Players</strong> don't run a campaign. A subscription is optional, since GMs can share content with them.</li>
+        </ul>
+        <h3>Key user tasks</h3>
+        <ul class="plain">
+          <li>Create a character with the Character Builder</li>
+          <li>Create a new campaign</li>
+          <li>Share campaign content with players</li>
+          <li>Access campaign information as a player</li>
+          <li>Find a local group or event</li>
+          <li>Quickly look up a rule during gameplay</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Content inventory -->
+    <section class="wrap cs-section">
+      <div class="text-col">
+        <p class="section-eyebrow">Research</p>
+        <h2>Content Inventory</h2>
+        <p>We went through the main navigation one section at a time, logging every dropdown, sub-menu, and link with a hierarchical ID, title, URL, content type, and notes. Along the way we flagged unclickable headings, login-only links, duplicate URLs, off-site links, and near-duplicate pages.</p>
+        <h3>What we found</h3>
+        <ul class="plain">
+          <li>"Play D&amp;D" is too broad, and "Rules" is extremely content-dense.</li>
+          <li>Jargon like "Homebrew" and "Unearthed Arcana" means little to new players.</li>
+          <li>"Basic Rules" appears under both Rules and Library.</li>
+          <li>Some links leave the site without warning.</li>
+          <li>Help is scattered across the Help Portal, Support Forum, Creator FAQ, and Get Started.</li>
+          <li>Tools are lumped together under "More Tools."</li>
+        </ul>
+      </div>
+      <figure class="media-block">
+        <img class="media" src="../images/dnd/content-inventory.png" alt="Content inventory spreadsheet of D&amp;D Beyond's main navigation">
+        <figcaption>Content inventory of the main navigation</figcaption>
+      </figure>
+      <figure class="media-block">
+        <img class="media" src="../images/dnd/sitemap-pilot.png" alt="Proposed pilot sitemap">
+        <figcaption>Our first proposed sitemap, used as the starting point for testing</figcaption>
+      </figure>
+    </section>
+
+    <!-- Card sorts -->
+    <section class="wrap cs-section" id="ideate">
+      <div class="text-col">
+        <p class="section-eyebrow">Ideate</p>
+        <h2>Card Sorting</h2>
+        <p>Card sorting was new to me, and it quickly became one of my favorite parts of the project. It was fun to compare where we assumed cards would go with where participants actually placed them. We ran a pilot and two full rounds, changing the cards between each one.</p>
+        <ol class="findings">
+          <li>
+            <h3>Pilot: moderated closed sort</h3>
+            <p><strong>Finding:</strong> Our one participant, both a player and a DM, struggled with unclear names, too many categories, "D&amp;D" in too many card names, and a duplicate card.</p>
+            <p><strong>Change:</strong> Added pre-test questions on experience and role, renamed "D&amp;D Tools" to "Tools," merged "How to Play D&amp;D" with "Play D&amp;D," and removed the duplicate Basic Rules card.</p>
+            <div class="findings-figs">
+              <figure><img class="media" src="../images/dnd/cardsort-pilot-results.png" alt="Card sort pilot results: where the participant placed each card across categories C1 to C8"><figcaption>Card sort pilot results</figcaption></figure>
+            </div>
+          </li>
+          <li>
+            <h3>Round 1: an overloaded category</h3>
+            <p><strong>Finding:</strong> "How to Play D&amp;D" held about 14 of 44 cards on average, and similarly named cards were grouped together. D&amp;D Beyond Drops, Avrae Discord Bot, Changelog, and Articles had high variance. Most participants were experts.</p>
+            <p><strong>Change:</strong> Split How to Play into "Rules" and "Compendium," and renamed jargon-heavy cards: Changelog → Fixes and Updates, Homebrew → Community Creations, D&amp;D Beyond Drops → D&amp;D subscription content, Create a Character → Character Builder.</p>
+            <div class="findings-figs">
+              <figure><img class="media" src="../images/dnd/cardsort1-results.png" alt="Card sort round 1 results: placement counts for each card across categories C1 to C7"><figcaption>Card sort round 1 results</figcaption></figure>
+            </div>
+          </li>
+          <li>
+            <h3>Round 2: newer players, new problems</h3>
+            <p><strong>Finding:</strong> With more new users this round, "Compendium" wasn't associated with game content, and Socials was confused with Community Hub. Monsters, Feats, D&amp;D Encounters, and Classes had high variance.</p>
+            <p><strong>Change:</strong> Planned to rename Compendium, moved Socials to the footer, combined similar cards, added a way to teach game terms, and renamed D&amp;D Encounters to D&amp;D Encounter Builder.</p>
+            <div class="findings-figs">
+              <figure><img class="media" src="../images/dnd/cardsort2-results.png" alt="Card sort round 2 results"><figcaption>Card sort round 2 results</figcaption></figure>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Tree tests -->
+    <section class="wrap cs-section" id="test">
+      <div class="text-col">
+        <p class="section-eyebrow">Test</p>
+        <h2>Tree Testing</h2>
+        <p>Next we tested the new structure with tree tests, asking participants to find content using only the navigation labels. After a pilot and two rounds, overall success rose from 45% in round 1 to 70.8% in round 2.</p>
+      </div>
+
+      <!-- Pilot -->
+      <div class="tt-round">
+        <div class="text-col">
+          <h3>Pilot</h3>
+          <p class="tt-meta">1 participant · 4 tasks</p>
+        </div>
+        <div class="tt-tasks">
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 1</span><span class="tt-badge success">Success</span></p>
+            <p class="tt-prompt">"You find out that your D&amp;D Beyond Subscription comes with weekly content! Where would you go to find this content?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Our participant navigated to Compendium first rather than Marketplace.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 2</span><span class="tt-badge success">Success</span></p>
+            <p class="tt-prompt">"You have started playing a D&amp;D campaign and want to find a new weapon for your character. Where would you go to browse available weapons?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Our participant navigated to Compendium and then Equipment, but hesitated to confirm their selection.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 3</span><span class="tt-badge fail">Fail</span></p>
+            <p class="tt-prompt">"You want to create your own custom D&amp;D class for an upcoming game. Where would you go to start making this custom class?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Our participant navigated to Tools and selected Character Builder, suggesting they viewed custom content creation as a tool.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 4</span><span class="tt-badge success">Success</span></p>
+            <p class="tt-prompt">"You are interested in playing D&amp;D but don't have people to play with. Where would you start looking for people to play with?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Our participant navigated directly to Community Hub and selected the Find a Group feature.</p>
+          </article>
+        </div>
+        <div class="text-col">
+          <p class="tt-label">Changes made</p>
+          <ul class="plain">
+            <li>Moved Subscriber Content to Compendium to align with user mental models, and renamed it D&amp;D Beyond+ to test whether users understood what the content was for.</li>
+            <li>Added Equipment sub-menus (Weapons, Armor, Items, Magic Items) to help users feel confident in their selection.</li>
+            <li>Proposed a Custom Content Creator tool to align with mental models, and added success paths for Task 3, since custom content ("Homebrew") can be reached from the content you're creating.</li>
+            <li>Combined Find a Group and Event Locator into Event &amp; Group Finder.</li>
+            <li>Moved Socials to the footer to avoid confusion with Community Hub.</li>
+            <li>Reworded Task 1 so it wasn't a "find and select" task, and reordered tasks to start with an easier one.</li>
+          </ul>
+        </div>
+        <div class="findings-figs">
+          <figure><img class="media" src="../images/dnd/treetest-pilot-results.png" alt="Tree test pilot results: 60% success, 40% directness, with task-by-task breakdown"><figcaption>Tree test pilot results</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- Round 1 -->
+      <div class="tt-round">
+        <div class="text-col">
+          <h3>Round 1</h3>
+          <p class="tt-meta">5 participants · 45% success · 20% directness</p>
+        </div>
+        <div class="tt-tasks">
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 1</span><span class="tt-badge success">4/5 Success</span></p>
+            <p class="tt-prompt">"You have started playing a D&amp;D campaign and want to find a new sword for your Barbarian. Where would you go to browse available swords?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Participants tended to go to Tools first, but after exploring the tree they found Weapons under Compendium. One participant went to Get Started under Rules.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 2</span><span class="tt-badge fail">1/5 Success</span></p>
+            <p class="tt-prompt">"You want to create your own custom D&amp;D sub-class for an upcoming game. Where would you go to start making this custom class?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>One participant found the Custom Content Creator indirectly while others struggled to find it. The three who failed went to Tools but didn't see the Custom Content Creator in that dropdown.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 3</span><span class="tt-badge success">4/5 Success</span></p>
+            <p class="tt-prompt">"You are interested in playing D&amp;D and want to look for games being hosted near you. Where would you go to start browsing for games?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Four of five participants went to Community Hub first, two of them directly to Group &amp; Event Finder. The participant who failed went to Tools → D&amp;D Beyond+.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 4</span><span class="tt-badge fail">0/5 Success</span></p>
+            <p class="tt-prompt">"You find out that your D&amp;D Beyond Subscription comes with weekly content! Where would you go to view this content?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>No participants succeeded. Two went to D&amp;D Beyond Subscription, while others landed in Fixes &amp; Updates, Newsletters, and the D&amp;D Beyond Mobile App.</p>
+          </article>
+        </div>
+        <div class="text-col">
+          <p class="tt-label">Changes made</p>
+          <ul class="plain">
+            <li>Users didn't understand the name D&amp;D Beyond+, so we renamed it Subscriber Content.</li>
+            <li>Reorganized Tools to make the Custom Content Creator more visible, moving it above the D&amp;D Beyond Mobile App.</li>
+            <li>Moved Character Sheets to Rules.</li>
+            <li>Reworded Task 2 and allowed more success paths: users who navigate to the content they're making (such as Classes) get an option to create their own in the Custom Content Creator.</li>
+            <li>Although 4/5 users succeeded at Task 1, we kept Compendium to test it with a new round of participants.</li>
+          </ul>
+        </div>
+        <div class="findings-figs">
+          <figure><img class="media" src="../images/dnd/treetest-round1-results.png" alt="Tree test round 1 results: 45% success, 20% directness, with task-by-task breakdown"><figcaption>Tree test round 1 results</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- Round 2 -->
+      <div class="tt-round">
+        <div class="text-col">
+          <h3>Round 2</h3>
+          <p class="tt-meta">6 participants · 70.8% success · 45.8% directness</p>
+        </div>
+        <div class="tt-tasks">
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 1</span><span class="tt-badge mixed">3/6 Success</span></p>
+            <p class="tt-prompt">"You have started playing a D&amp;D campaign and want to find a new sword for your Barbarian. Where would you go to browse available swords?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Three participants found Equipment under Compendium, but others went to Tools, and one went to Marketplace.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 2</span><span class="tt-badge success">5/6 Success</span></p>
+            <p class="tt-prompt">"You want to create your own custom D&amp;D sub-class for an upcoming game. Where would you go to start making this custom class?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>One participant went directly to the Custom Content Creator while others found it indirectly. One successful participant went to Community Creations, where community custom content lives.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 3</span><span class="tt-badge success">5/6 Success</span></p>
+            <p class="tt-prompt">"You are interested in playing D&amp;D and want to look for games being hosted near you. Where would you go to start browsing for games?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>All five successful participants went directly to Community Hub, so Group &amp; Event Finder has found its home. The one "failure" chose D&amp;D Encounters, which is actually a real community event, making this effectively a complete success.</p>
+          </article>
+          <article class="tt-task">
+            <p class="tt-head"><span>Task 4</span><span class="tt-badge success">4/6 Success</span></p>
+            <p class="tt-prompt">"You find out that your D&amp;D Beyond Subscription comes with weekly content! Where would you go to view this content?"</p>
+            <p class="tt-label">What we learned</p>
+            <p>Four participants found Subscriber Content under Compendium, two directly and two indirectly. The users who failed went to Newsletters under Community Hub.</p>
+          </article>
+        </div>
+        <div class="text-col">
+          <p class="tt-label">Changes made</p>
+          <ul class="plain">
+            <li>As much as we wanted to keep Compendium, we renamed it Library to better match users' mental model of browsing game content. We'd run another tree test if our timeline allowed.</li>
+            <li>We hope the rename also makes Subscriber Content easier to find.</li>
+          </ul>
+        </div>
+        <div class="findings-figs">
+          <figure><img class="media" src="../images/dnd/treetest-round2-results.png" alt="Tree test round 2 results: 70.8% success, 45.8% directness, with task-by-task breakdown"><figcaption>Tree test round 2 results</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sitemap -->
+    <section class="wrap cs-section">
+      <div class="text-col">
+        <p class="section-eyebrow">Define</p>
+        <h2>Final Sitemap</h2>
+        <p>The card sorts and tree tests evolved the sitemap into six clear sections: Rules, Library, Tools, Marketplace, Community Hub, and Help &amp; Support. We moved Socials to the footer, merged Articles and News into a single Newsletter page, created an Equipment category, raised the Custom Content Creator in the hierarchy, and moved Character Sheets into Rules.</p>
+      </div>
+      <figure class="media-block">
+        <img class="media" src="../images/dnd/sitemap-v3.png" alt="Final sitemap version 3">
+        <figcaption>Sitemap v3</figcaption>
+      </figure>
+    </section>
+
+    <!-- Heuristic analysis -->
+    <section class="wrap cs-section" id="evaluate">
+      <div class="text-col">
+        <p class="section-eyebrow">Evaluate</p>
+        <h2>Heuristic Task Analysis</h2>
+        <p>We evaluated two key tasks against usability heuristics. Both scored just <strong>2.24 out of 5</strong>.</p>
+        <h3>Creating a character</h3>
+        <p class="score">Overall score: <strong>2.24/5</strong></p>
+        <p class="cs-label">Observations</p>
+        <ul class="plain">
+          <li>The current interface does not include a progress bar. This can make it difficult for users to understand how far along in the character creation process they are.</li>
+          <li>When a user has not completed a section, the system does not provide feedback as to where the user's attention is needed in the process.</li>
+          <li>We found that the system did not separate 5e and 5.5e rules, which could lead to a user creating a character with mixed game systems. This, however, was remedied by D&amp;D Beyond during an update while we were conducting user testing!</li>
+          <li>There are not enough support tools for newer players who are looking to learn, as there is still no information on what makes 5.5e vs. 5e D&amp;D different.</li>
+          <li>Some of the symbols in the form are actually pop-ups, not aligning with user mental models.</li>
+          <li>Sometimes the Character Creator feels more like filling out a form than building a character.</li>
+          <li>While D&amp;D Beyond did break 5e and 5.5e into separate sections, they still allow mixing of game system rules in the configuration section. All options start out as selected, making it difficult for newer players to understand what is needed vs. what is optional.</li>
+        </ul>
+      </div>
+      <figure class="media-block">
+        <img class="media natural" src="../images/dnd/heuristic-character-annotated.webp" alt="Annotated screenshots of the D&amp;D Beyond Character Builder: 1. step navigation, 2. Choose a Class list, 3. class arrow buttons, 4. Character Preferences sources all checked by default">
+        <figcaption>Heuristic analysis: Creating a Character</figcaption>
+      </figure>
+      <div class="text-col">
+        <h3>Creating a campaign</h3>
+        <p class="score">Overall score: <strong>2.24/5</strong></p>
+        <p class="cs-label">Observations</p>
+        <ul class="plain">
+          <li>There is an option to Create a Campaign in the top right corner. This button does not create the campaign a player is currently working on, but instead starts a new form.</li>
+          <li>Something disastrous happens if a user clicks this button after working on their Campaign Description. The toolbar lets users format and edit their description, but there is no save draft feature. Clicking the button deletes all of their hard work with no way to recover it.</li>
+          <li>There are several formatting tools, but no good way to understand what each one does without trial and error.</li>
+          <li>Once again, there seems to be a misalignment between call-to-action colors and brand colors.</li>
+          <li>There is currently a lack of suggestions for newer Game Masters making their first campaign. While the text boxes allow for user freedom, too much freedom can leave a user lost on where to begin. It's also an incredibly basic layout, where a user might as well open a text editor that lets them save their progress.</li>
+        </ul>
+      </div>
+      <figure class="media-block">
+        <img class="media natural" src="../images/dnd/heuristic-campaign-annotated.png" alt="Annotated screenshot of D&amp;D Beyond's Create a Campaign page: 1. Create a Campaign button in the top right, 2. formatting toolbar, 3. Create Campaign button">
+        <figcaption>Heuristic analysis: Creating a Campaign</figcaption>
+      </figure>
+    </section>
+
+    <!-- Wireframes -->
+    <section class="wrap cs-section" id="design">
+      <div class="text-col">
+        <p class="section-eyebrow">Design</p>
+        <h2>Wireframes</h2>
+        <p class="proto-cta"><a class="btn-proto" href="https://www.figma.com/proto/ARqk0kEwu9kG4ZDiGcXkA1/Dnd-Beyond-Redesign?node-id=26-1287&amp;p=f&amp;t=AQIzrsYSxM4LxxP1-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=26%3A1287&amp;show-proto-sidebar=1" target="_blank" rel="noopener">View Prototype <span aria-hidden="true">↗</span></a></p>
+        <p>Using our heuristic findings, my teammate Vasanth designed wireframes for both flows, and I helped annotate the campaign creation wires. Every change traces back to a problem we found: adding a progress bar, letting users self-identify their experience, separating rule sets, adding info bubbles, and letting users save their progress.</p>
+      </div>
+
+      <figure class="media-block">
+        <img class="media" src="../images/dnd/wireframes-character.png" alt="Task 1 Create a Character annotated wireframes: navigation bar with progress steps, highlighted sections needing attention, and a character overview review screen">
+        <figcaption>Task 1: Create a Character</figcaption>
+      </figure>
+      <figure class="media-block">
+        <img class="media" src="../images/dnd/wireframes-campaign.png" alt="Task 2 Create a Campaign annotated wireframes: premade campaign option, progress bar, new or experienced DM choice, rule set selection, info bubbles, and save draft">
+        <figcaption>Task 2: Create a Campaign</figcaption>
+      </figure>
+    </section>
+
+    <!-- Reflection -->
+    <section class="wrap cs-section" id="reflect">
+      <div class="text-col">
+        <p class="section-eyebrow">Reflect</p>
+        <h2>Takeaways</h2>
+        <h3>My contributions</h3>
+        <ul class="plain">
+          <li>Helped build the content inventory and run the open card sort</li>
+          <li>Ran the card sort pilot and rounds 1 and 2, analyzed the data, and made the changes between sorts</li>
+          <li>Helped brainstorm the tree test pilot tasks and analyzed the tree test data</li>
+          <li>Helped with the heuristic task analysis and annotated the Create a Campaign wireframes</li>
+          <li>Helped with the final draft of the presentation</li>
+        </ul>
+        <h3>What I learned</h3>
+        <p>Card sorting and tree testing were both new to me, and learning the advantages of each was a great experience. Adding questions about participants' experience level helped us understand our data: our first card sort was mostly experts and our second mostly newer users, and seeing how that shaped the results was a valuable lesson.</p>
+        <p>My biggest takeaway was the importance of understanding your goals and scope. They set the foundation for the entire project. Clear goals give you direction, and a clear scope tells you what you can and need to do within the time you have.</p>
+      </div>
+    </section>
+
+    <!-- More projects -->
+    <section class="more">
+      <div class="wrap">
+        <div class="more-head">
+          <h2>More projects</h2>
+          <a href="../index.html">View all</a>
+        </div>
+        <div class="projects">
+          <a class="project-card" href="beefriendly.html">
+            <div class="thumb"><img src="../images/beefriendly/cover.png" alt="BeeFriendly app welcome screen"></div>
+            <h3>BeeFriendly, <span>Mobile App &amp; Website</span></h3>
+          </a>
+          <a class="project-card" href="fantasy-train.html">
+            <div class="thumb dark"><img src="../images/train/cover.jpg" alt="Fantasy Train Adventure screens on phones"></div>
+            <h3>Fantasy Train Adventure, <span>Mobile Game UI</span></h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Justin Myers.</p>
+      <ul>
+        <li><a href="mailto:myersjustin53@gmail.com">Email</a></li>
+        <li><a href="#" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/jmyersux" target="_blank">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../js/carousel.js"></script>
+</body>
+</html>

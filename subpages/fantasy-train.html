@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy Train Adventure | Justin Myers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon/icon-32.png">
+  <link rel="apple-touch-icon" href="../images/favicon/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../index.html">JM</a>
+      <nav class="nav">
+        <a class="active" href="../index.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="../Justin_Myers_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Title -->
+    <section class="cs-hero wrap">
+      <p class="cs-dates">2026 <span>Solo Project · Mobile Game App</span></p>
+      <h1>Fantasy Train Adventure</h1>
+    </section>
+
+    <!-- Cover image -->
+    <div class="wrap">
+      <div class="thumb cs-cover phone-hero train-hero">
+        <img src="../images/train/hero-phone.png" alt="Fantasy Train Adventure home screen on a phone: pixel-art mountain and forest, level, fuel, gold and crystal counters, News, Mail, Guild and Events buttons, and a bottom nav of Home, Quests, Team, Upgrade and Base">
+      </div>
+      <p class="proto-cta center"><a class="btn-proto" href="https://www.figma.com/proto/jhNWncZiwuth2MzCNptKRx/Train-Mobile-Game-UI?node-id=1-1424&amp;starting-point-node-id=1%3A1424&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;show-proto-sidebar=1" target="_blank" rel="noopener">View Prototype <span aria-hidden="true">↗</span></a></p>
+      <nav class="jump-nav" aria-label="Jump to section">
+        <a href="#overview">Overview</a>
+        <a href="#research">Research</a>
+        <a href="#ideate">Ideate</a>
+        <a href="#wireframe">Wireframe</a>
+        <a href="#test">Test</a>
+        <a href="#iterate">Iterate</a>
+        <a href="#design">Design</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#reflect">Reflect</a>
+      </nav>
+    </div>
+
+    <!-- Details -->
+    <section class="wrap">
+      <div class="text-col details">
+        <h2>Details</h2>
+        <dl>
+          <dt>Role</dt>
+          <dd>UX Designer leading the app from conception to delivery (solo project)</dd>
+          <dt>Focus</dt>
+          <dd>User Interviews, Paper &amp; Digital Wireframing, Low- &amp; High-Fidelity Prototyping, Usability Studies, Accessibility, Iterating on Designs, Information Architecture, Responsive Design</dd>
+          <dt>Tools</dt>
+          <dd>Figma, pencil &amp; paper</dd>
+          <dt>Platform</dt>
+          <dd>Mobile Game (Android)</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Big callout -->
+    <section class="wrap">
+      <p class="callout">A mobile game app with a vertical screen layout, so it can be played one-handed.</p>
+    </section>
+
+    <!-- Overview -->
+    <section class="wrap cs-section" id="overview">
+      <div class="text-col">
+        <p class="section-eyebrow">Overview</p>
+        <h2>Overview</h2>
+        <p>Fantasy Train Adventure is a new mobile game: a team-builder RPG designed to be played in a vertical format. Players build teams and fight monsters, all while traveling the beautiful world on their customizable train.</p>
+        <h3>The Problem</h3>
+        <p>The mobile game's user flow was too complicated and confusing to navigate, with too many menus to get through when trying to complete simple objectives.</p>
+        <h3>The Goal</h3>
+        <p>Design an app for Fantasy Train Adventure that lets users easily navigate and play the game.</p>
+      </div>
+
+      <!-- Solution carousel: core loop -->
+      <div class="carousel" aria-roledescription="carousel" aria-label="Core game loop screens">
+        <p class="carousel-eyebrow">The Solution</p>
+        <h3 class="carousel-title">From the station to the battlefield and back</h3>
+        <div class="carousel-viewport">
+          <div class="carousel-track" tabindex="0">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 8">
+              <p class="slide-label">Start Screen</p>
+              <p class="slide-text">The title screen sets the pixel-art tone before the player taps in.</p>
+              <img src="../images/train/phones/start.png" alt="Fantasy Train Adventure start screen in a phone">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 8">
+              <p class="slide-label">Home</p>
+              <p class="slide-text">Resources sit across the top, and News, Mail, Guild, and Events are one tap away.</p>
+              <img src="../images/train/phones/home.png" alt="Home screen with resource bar, side menu buttons, and bottom navigation">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 8">
+              <p class="slide-label">Quest List</p>
+              <p class="slide-text">Main and side quests are split so story progress is never lost among side jobs.</p>
+              <img src="../images/train/phones/quest-list.png" alt="Quest list with Chapter 3 main quest and Settlement Help and Gather Supplies side quests">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="4 of 8">
+              <p class="slide-label">Team Select</p>
+              <p class="slide-text">Saved teams of three show every hero's portrait and level at a glance.</p>
+              <img src="../images/train/phones/team-select.png" alt="Choose your team screen with four saved teams of three heroes">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="5 of 8">
+              <p class="slide-label">Battle</p>
+              <p class="slide-text">The turn order runs along the top, and the active hero's health, mana, and skills sit below.</p>
+              <img src="../images/train/phones/battle.png" alt="Turn-based battle screen with turn order, heroes and enemies, and skill buttons">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="6 of 8">
+              <p class="slide-label">Choose Target</p>
+              <p class="slide-text">After picking a skill, the player chooses a target before confirming the attack.</p>
+              <img src="../images/train/phones/battle-target.png" alt="Battle screen with Skill 1 selected and a Choose Target prompt">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="7 of 8">
+              <p class="slide-label">Mission Complete</p>
+              <p class="slide-text">Rewards show EXP per hero, the spoils collected, and quick Repeat or Next actions.</p>
+              <img src="../images/train/phones/rewards.png" alt="Mission complete screen with EXP earned, hero portraits, spoils list, and Repeat and Next buttons">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="8 of 8">
+              <p class="slide-label">Upgrade</p>
+              <p class="slide-text">Materials from missions feed straight into upgrading characters, weapons, and the train.</p>
+              <img src="../images/train/phones/upgrade.png" alt="Upgrade menu with Characters, Weapons, and Train options over a blacksmith background">
+            </article>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous screen">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next screen">&#8250;</button>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="wrap cs-section" id="research">
+      <div class="text-col">
+        <p class="section-eyebrow">Research</p>
+        <h2>Understanding the User</h2>
+        <p>I conducted interviews and created personas to understand the users and design for their needs. The primary user groups identified through research were teens and adults looking for a way to pass the time and relax.</p>
+        <p class="cs-label">Pain points</p>
+        <ol class="findings">
+          <li>
+            <h3>Time</h3>
+            <p>Both adults and teens can have busy schedules and don't have a lot of time to put into a game at once.</p>
+          </li>
+          <li>
+            <h3>Information Architecture</h3>
+            <p>The menus were too complicated and not user friendly.</p>
+          </li>
+          <li>
+            <h3>Accessibility</h3>
+            <p>Some games use a horizontal layout, which some users have difficulty using.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Paper sketches -->
+    <section class="wrap cs-section" id="ideate">
+      <div class="text-col">
+        <p class="section-eyebrow">Ideate</p>
+        <h2>Paper Sketches</h2>
+        <p>I started on graph paper to work out the layout of the busiest screens before opening Figma. Sketching made it quick to try ideas for the team screen, a mission map, and the battle UI, and to settle on a five-tab bottom nav: Home, Missions, Teams, Upgrades, and Base.</p>
+      </div>
+
+      <div class="carousel" aria-roledescription="carousel" aria-label="Paper sketches">
+        <div class="carousel-viewport">
+          <div class="carousel-track" tabindex="0">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 2">
+              <p class="slide-label">Team &amp; Mission Select</p>
+              <p class="slide-text">A team screen with heroes, stats, and a support skill, next to a branching mission map.</p>
+              <img src="../images/train/sketch-teams-missions.jpg" alt="Pencil sketch of a Team Select screen and a Mission Select map with numbered missions connected by arrows">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 2">
+              <p class="slide-label">Battle UI</p>
+              <p class="slide-text">Turn order, player and enemy teams, health and mana, three skills, Pass, and Attack.</p>
+              <img src="../images/train/sketch-battle.jpg" alt="Pencil sketch of the battle UI with turn order, player team and enemy team, and skill buttons">
+            </article>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous sketch">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next sketch">&#8250;</button>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- Low-fi -->
+    <section class="wrap cs-section" id="wireframe">
+      <div class="text-col">
+        <p class="section-eyebrow">Wireframe</p>
+        <h2>Low-Fidelity Wireframes</h2>
+        <p>Next I moved the two most complex screens into grayscale wireframes. The quest list split Main Quest and Side Quest into clear groups. The battle screen took the most work: it had to fit the turn order, the battlefield, the active hero's skills, and a preview of the target's health, hit chance, and bleed chance before the player commits with Commence Attack.</p>
+      </div>
+      <figure class="media-block">
+        <img class="media fit-screen" src="../images/train/lowfi-wireframes.png" alt="Low-fidelity wireframes of the Quest List and In Mission battle screens">
+        <figcaption>Low-fi Quest List and In Mission screens</figcaption>
+      </figure>
+    </section>
+
+    <!-- Usability studies -->
+    <section class="wrap cs-section" id="test">
+      <div class="text-col">
+        <p class="section-eyebrow">Test</p>
+        <h2>Usability Study Findings</h2>
+        <p>I conducted two rounds of usability studies. The first study's results helped guide the design from wireframes to mockups. The second used a high-fidelity prototype and revealed which parts of the mockups needed refining.</p>
+      </div>
+      <div class="tt-tasks study-rounds">
+        <article class="tt-task">
+          <p class="tt-head"><span>Round 1 findings</span></p>
+          <ol>
+            <li>Users wanted an easy-to-read layout for the upgrade screen.</li>
+            <li>Users didn't see why the Mail button was on every screen, since it wouldn't be used much after logging in.</li>
+          </ol>
+        </article>
+        <article class="tt-task">
+          <p class="tt-head"><span>Round 2 findings</span></p>
+          <ol>
+            <li>Some page layouts seemed a bit cluttered at the top.</li>
+            <li>Some users wanted all the navigation options in one spot, instead of at both the top and bottom of the screen.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mid-fi -->
+    <section class="wrap cs-section" id="iterate">
+      <div class="text-col">
+        <p class="section-eyebrow">Iterate</p>
+        <h2>Mid-Fidelity Mockups</h2>
+        <p>The mid-fi mockups worked out the team and character management screens: three heroes with their stats, equipment slots for weapon, armor, and accessory, and an upgrade screen where the player feeds in materials with a slider.</p>
+      </div>
+
+      <div class="carousel" aria-roledescription="carousel" aria-label="Mid-fidelity mockups">
+        <div class="carousel-viewport">
+          <div class="carousel-track" tabindex="0">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 3">
+              <p class="slide-label">Team</p>
+              <p class="slide-text">Three heroes with stats, plus Team Roster, Optimize Team, and Edit Team.</p>
+              <img src="../images/train/midfi-team.png" alt="Mid-fidelity Team screen with three hero placeholders and stat tables">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 3">
+              <p class="slide-label">Character Equipment</p>
+              <p class="slide-text">Weapon, armor, and accessory slots, each showing the stats it adds.</p>
+              <img src="../images/train/midfi-character.webp" alt="Mid-fidelity character screen with equipment slots and stats in a phone frame">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 3">
+              <p class="slide-label">Character Upgrade</p>
+              <p class="slide-text">Upgrade materials are added with a slider before confirming.</p>
+              <img src="../images/train/midfi-upgrade.webp" alt="Mid-fidelity character upgrade screen with an upgrade materials slider in a phone frame">
+            </article>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous mockup">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next mockup">&#8250;</button>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+
+      <div class="text-col changes-intro">
+        <h3>Changes made</h3>
+        <p>Based on the insights from the usability studies, I made changes to improve the app's layout and navigation.</p>
+      </div>
+
+      <div class="before-after">
+        <div class="text-col">
+          <p class="cs-label">Upgrade screen</p>
+          <p>Changing the upgrade from an overlay to its own screen gave it more space. The elements stayed in the same places, but the screen became easier to use and understand.</p>
+        </div>
+        <div class="img-row two phones-row">
+          <figure>
+            <img src="../images/train/midfi-upgrade.webp" alt="Before: mid-fidelity character upgrade overlay">
+            <figcaption><strong>Before</strong> · Upgrade as an overlay</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/train/phones/levelup-materials.png" alt="After: high-fidelity character upgrade screen with stats, level, and upgrade materials">
+            <figcaption><strong>After</strong> · Upgrade on its own screen</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="before-after">
+        <div class="text-col">
+          <p class="cs-label">Top of the screen</p>
+          <p>Getting rid of the Mail and Menu buttons allowed me to move the elements up and next to each other, which made the layout less cluttered and easier to read. Moving the user info into a single row straight across the top, instead of stacking it, also made the app easier to read.</p>
+        </div>
+        <div class="img-row two phones-row">
+          <figure>
+            <img src="../images/train/midfi-team.png" alt="Before: mid-fidelity Team screen with stacked user info and Mail and Menu buttons at the top">
+            <figcaption><strong>Before</strong> · Stacked user info with Mail and Menu buttons</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/train/phones/team-stats.png" alt="After: high-fidelity Team screen with level, fuel, gold, and crystal in one row across the top, three heroes with stats, the Train Support Skill, and Roster, Optimize, and Edit Team buttons">
+            <figcaption><strong>After</strong> · User info in one row across the top</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hi-fi -->
+    <section class="wrap cs-section" id="design">
+      <div class="text-col">
+        <p class="section-eyebrow">Design</p>
+        <h2>High-Fidelity Design</h2>
+        <p class="proto-cta"><a class="btn-proto" href="https://www.figma.com/proto/jhNWncZiwuth2MzCNptKRx/Train-Mobile-Game-UI?node-id=1-1424&amp;starting-point-node-id=1%3A1424&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;show-proto-sidebar=1" target="_blank" rel="noopener">View Prototype <span aria-hidden="true">↗</span></a></p>
+        <p>For the final UI I paired pixel-art backgrounds and portraits with a deep teal, red, and blue palette. Slanted banner headers and chunky buttons give it a game feel, while plain, high-contrast labels keep it readable. I built a shared top bar and bottom nav as components so every screen stays consistent, then wired the screens into a clickable prototype.</p>
+      </div>
+      <div class="carousel" aria-roledescription="carousel" aria-label="Quests and battle flow">
+        <p class="carousel-eyebrow">Core Flow</p>
+        <h3 class="carousel-title">Quests &amp; Battle</h3>
+        <div class="carousel-viewport">
+          <div class="carousel-track" tabindex="0">
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="1 of 6">
+              <p class="slide-label">Quest Details</p>
+              <p class="slide-text">Selecting a quest shows its missions before the player commits.</p>
+              <img src="../images/train/phones/quest-select.png" alt="Quest select screen">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="2 of 6">
+              <p class="slide-label">Team Confirm</p>
+              <p class="slide-text">A last look at the chosen team before heading out.</p>
+              <img src="../images/train/phones/team-confirm.png" alt="Team confirm screen">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="3 of 6">
+              <p class="slide-label">In Mission</p>
+              <p class="slide-text">The active hero is marked on the battlefield and in the turn order.</p>
+              <img src="../images/train/phones/battle.png" alt="In mission battle screen">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="4 of 6">
+              <p class="slide-label">Choose Target</p>
+              <p class="slide-text">The selected skill is highlighted, and the prompt tells the player what to do next.</p>
+              <img src="../images/train/phones/battle-target.png" alt="Battle screen prompting the player to choose a target">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="5 of 6">
+              <p class="slide-label">Commence Attack</p>
+              <p class="slide-text">The target's expected damage, hit chance, and bleed chance appear before confirming.</p>
+              <img src="../images/train/phones/battle-commence.png" alt="Battle screen with target preview and Commence Attack button">
+            </article>
+            <article class="carousel-slide" aria-roledescription="slide" aria-label="6 of 6">
+              <p class="slide-label">Rewards</p>
+              <p class="slide-text">EXP, spoils, and gold, with Repeat for farming materials.</p>
+              <img src="../images/train/phones/rewards.png" alt="Mission complete rewards screen">
+            </article>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Previous screen">&#8249;</button>
+          <button class="carousel-btn next" type="button" aria-label="Next screen">&#8250;</button>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+
+      <div class="img-row three phones-row">
+        <figure>
+          <img src="../images/train/phones/roster.png" alt="Character roster screen">
+          <figcaption><strong>Roster</strong> · Every hero the player owns, ready to swap into a team.</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/train/phones/character.png" alt="Character info screen with stats, equipment, and skill descriptions">
+          <figcaption><strong>Character Info</strong> · Stats, equipment, and skills on one screen.</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/train/phones/levelup-materials.png" alt="Character level up screen with Platinum Ore materials selected">
+          <figcaption><strong>Level Up</strong> · Materials from missions feed straight into upgrades.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Accessibility -->
+    <section class="wrap cs-section" id="accessibility">
+      <div class="text-col">
+        <p class="section-eyebrow">Accessibility</p>
+        <h2>Accessibility Considerations</h2>
+        <ol class="findings">
+          <li>
+            <h3>Vertical layout</h3>
+            <p>I used a layout where the whole game can be played and navigated with just one hand.</p>
+          </li>
+          <li>
+            <h3>Icons</h3>
+            <p>I used icons and bigger buttons to help users navigate the app.</p>
+          </li>
+          <li>
+            <h3>Contrast</h3>
+            <p>I used colors that make text easy to read and that pass WCAG contrast guidelines.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Reflection -->
+    <section class="wrap cs-section" id="reflect">
+      <div class="text-col">
+        <p class="section-eyebrow">Reflect</p>
+        <h2>Takeaways</h2>
+        <h3>What I learned</h3>
+        <p>Game UI has to balance mood with clarity. The pixel art and banners sell the fantasy, but the battle screen only worked once every piece of information had a clear place: whose turn it is, what a skill does, and what will happen before the player commits.</p>
+        <p>Working solo meant moving through the whole process myself. Starting on paper kept early ideas cheap, and building the top bar and bottom nav as components saved time once the screen count grew.</p>
+        <h3>Next steps</h3>
+        <ul class="plain">
+          <li>Run another round of usability studies focused on the battle flow</li>
+          <li>Design the Base tab and the Train upgrade path</li>
+          <li>Add tutorial screens to introduce skills and the Train support skill</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- More projects -->
+    <section class="more">
+      <div class="wrap">
+        <div class="more-head">
+          <h2>More projects</h2>
+          <a href="../index.html">View all</a>
+        </div>
+        <div class="projects">
+          <a class="project-card" href="dnd-beyond.html">
+            <div class="thumb dark"><img src="../images/dnd/cover-phones.jpg" alt="Redesigned D&amp;D Beyond home, Create a Campaign, and Character Builder wireframes on phones"></div>
+            <h3>D&amp;D Beyond, <span>Website Redesign</span></h3>
+          </a>
+          <a class="project-card" href="beefriendly.html">
+            <div class="thumb"><img src="../images/beefriendly/cover.png" alt="BeeFriendly app welcome screen"></div>
+            <h3>BeeFriendly, <span>Mobile App &amp; Website</span></h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Justin Myers.</p>
+      <ul>
+        <li><a href="mailto:myersjustin53@gmail.com">Email</a></li>
+        <li><a href="#" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/jmyersux" target="_blank">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../js/carousel.js"></script>
+</body>
+</html>
